@@ -1,0 +1,2 @@
+# Execution guide
+The verified workflow is the Colab notebook. No web deployment is included. The extracted Python modules are a separate refactor and have not been end-to-end validated. For local execution, install requirements, obtain the CPU PyTorch build if needed, and run `python -m spacy download en_core_web_sm`. Run unit tests from the project root with `python -m unittest discover -s tests`.
