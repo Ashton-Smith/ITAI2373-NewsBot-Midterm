@@ -1,0 +1,7 @@
+
+# NewsBot 2.0 API Configuration Template
+# No API keys are required for the current implementation.
+# Never commit actual API keys or credentials.
+
+NEWS_API_KEY=
+TRANSLATION_API_KEY=
