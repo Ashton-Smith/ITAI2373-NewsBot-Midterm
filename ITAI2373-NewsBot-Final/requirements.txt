@@ -1,0 +1,15 @@
+
+pandas
+numpy
+matplotlib
+scikit-learn
+nltk
+spacy
+networkx
+plotly
+sentence-transformers
+transformers
+sentencepiece
+sacremoses
+langdetect
+torch
